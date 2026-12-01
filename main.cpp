@@ -1,0 +1,28 @@
+#include <iostream>
+#include <fstream>
+#include "helpers/map.h"
+#include <map>
+#include <string>
+
+/*
+ * MAP: (string, function pointer)
+*/
+std::map<std::string, std::string(*)(std::istream&)> function_map = {
+    {"day_01/a", day01a},
+};
+
+
+int main(int argc, char **argv) {
+    std::cout << "Welcome to AOC 2026!\n" << std::endl;
+
+    std::string want = argc > 1 ? std::string(argv[1]) + "/" + (argc > 2 ? argv[2] : "") : "";
+
+    for (auto &elem : function_map) {
+        if (!elem.first.starts_with(want)) continue;
+        std::ifstream in("input/" + elem.first + ".in");
+        std::cout << elem.first << std::endl;
+        std::cout << "\t" << elem.second(in) << std::endl;
+    }
+
+    return 0;
+}
