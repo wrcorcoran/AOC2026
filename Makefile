@@ -6,7 +6,7 @@ all: main
 	./main
 
 main:
-	g++ -I. -std=c++20 main.cpp $(SRCS) -o main
+	g++ -I. -std=c++23 main.cpp $(SRCS) -o main
 
 $(DAYS): main
 	./main $@ $(filter a b,$(MAKECMDGOALS))
