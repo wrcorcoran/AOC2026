@@ -4,3 +4,5 @@
 
 std::string day01a(std::istream &in);
 std::string day01b(std::istream &in);
+std::string day02a(std::istream &in);
+std::string day02b(std::istream &in);

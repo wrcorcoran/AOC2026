@@ -10,6 +10,8 @@
 std::map<std::string, std::string(*)(std::istream&)> function_map = {
     {"day_01/a", day01a},
     {"day_01/b", day01b},
+    {"day_02/a", day02a},
+    {"day_02/b", day02b},
 };
 
 
