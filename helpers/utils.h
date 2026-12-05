@@ -9,6 +9,9 @@
 #include <unordered_map>
 #include <print>
 #include <ranges>
+#include <regex>
+#include <set>
+#include <numeric>
 
 const int MOD = std::pow(10.0, 9.0) + 7.0;
 typedef unsigned long long ull;
