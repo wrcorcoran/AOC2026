@@ -1,5 +1,5 @@
-#include "helpers/map.h"
-#include "helpers/utils.h"
+#include "src/helpers/map.h"
+#include "src/helpers/utils.h"
 
 std::string day04a(std::istream &in)
 {

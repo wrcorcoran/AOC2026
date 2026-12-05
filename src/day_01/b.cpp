@@ -1,7 +1,7 @@
-#include "helpers/map.h"
-#include "helpers/utils.h"
+#include "src/helpers/map.h"
+#include "src/helpers/utils.h"
 
-std::string day01a(std::istream &in)
+std::string day01b(std::istream &in)
 {
     std::map<int, int> counts;
 
@@ -14,7 +14,7 @@ std::string day01a(std::istream &in)
 
     for (auto &[id, count] : counts)
     {
-        counts_to_item.push_back({count, id});
+        counts_to_item.push_back({-count, id});
     }
 
     std::priority_queue<std::tuple<int, int>> max_heap(counts_to_item.begin(), counts_to_item.end());

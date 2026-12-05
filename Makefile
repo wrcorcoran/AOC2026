@@ -1,5 +1,5 @@
-SRCS=day_*/*.cpp
-DAYS=$(wildcard day_*)
+SRCS=src/day_*/*.cpp
+DAYS=$(notdir $(wildcard src/day_*))
 .PHONY: all main clean $(DAYS) a b
 
 all: main
