@@ -8,3 +8,5 @@ std::string day02a(std::istream &in);
 std::string day02b(std::istream &in);
 std::string day03a(std::istream &in);
 std::string day03b(std::istream &in);
+std::string day04a(std::istream &in);
+std::string day04b(std::istream &in);

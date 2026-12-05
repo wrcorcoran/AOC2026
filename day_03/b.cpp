@@ -1,9 +1,9 @@
 #include "helpers/map.h"
 #include "helpers/utils.h"
 
-std::vector<std::pair<u_int, u_int>> rotations(u_int i, u_int j, u_int x, u_int y)
+std::vector<std::pair<uint, uint>> rotations(uint i, uint j, uint x, uint y)
 {
-    std::vector<std::pair<u_int, u_int>> res;
+    std::vector<std::pair<uint, uint>> res;
 
     std::vector<std::pair<int, int>> rotation_matrix = {{x, y}, {y, -x}, {-x, -y}};
 
@@ -28,23 +28,23 @@ std::string day03b(std::istream &in)
         grid.emplace_back(line.begin(), line.end());
     }
 
-    u_int n = grid.size();
-    u_int m = grid[0].size();
+    uint n = grid.size();
+    uint m = grid[0].size();
 
-    for (u_int stride = 1; stride < n + m; stride++)
+    for (uint stride = 1; stride < n + m; stride++)
     {
-        for (u_int i = 0; i < n; i++)
+        for (uint i = 0; i < n; i++)
         {
-            for (u_int j = 0; j < m; j++)
+            for (uint j = 0; j < m; j++)
             {
                 // std::println("{} {} {} {}", i, j, i_shift, j_shift);
                 // top left corner at (i, j)
                 if (grid[i][j] != '#')
                     continue;
 
-                for (u_int i_shift = 0; i_shift < stride; i_shift++)
+                for (uint i_shift = 0; i_shift < stride; i_shift++)
                 {
-                    u_int j_shift = stride - i_shift;
+                    uint j_shift = stride - i_shift;
                     bool valid = true;
                     for (auto [xi, xj] : rotations(i, j, i_shift, j_shift))
                     {

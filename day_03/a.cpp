@@ -11,14 +11,14 @@ std::string day03a(std::istream &in)
         grid.emplace_back(line.begin(), line.end());
     }
 
-    u_int n = grid.size();
-    u_int m = grid[0].size();
+    uint n = grid.size();
+    uint m = grid[0].size();
 
-    for (u_int stride = 1; stride < std::min(n, m); stride++)
+    for (uint stride = 1; stride < std::min(n, m); stride++)
     {
-        for (u_int i = 0; i < n - stride; i++)
+        for (uint i = 0; i < n - stride; i++)
         {
-            for (u_int j = 0; j < m - stride; j++)
+            for (uint j = 0; j < m - stride; j++)
             {
                 // top left corner at (i, j)
                 bool valid = true;
