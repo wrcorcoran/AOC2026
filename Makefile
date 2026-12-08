@@ -1,12 +1,21 @@
-SRCS=src/day_*/*.cpp
+CXXFLAGS=-I. -std=c++23 -MMD -MP
+SRCS=main.cpp $(wildcard src/day_*/*.cpp)
+OBJS=$(SRCS:%.cpp=build/%.o)
 DAYS=$(notdir $(wildcard src/day_*))
-.PHONY: all main clean $(DAYS) a b
+MAKEFLAGS += -j$(shell nproc)
+.PHONY: all clean $(DAYS) a b
 
 all: main
 	./main
 
-main:
-	g++ -I. -std=c++23 main.cpp $(SRCS) -o main
+main: $(OBJS)
+	g++ $^ -o $@
+
+build/%.o: %.cpp
+	@mkdir -p $(dir $@)
+	g++ $(CXXFLAGS) -c $< -o $@
+
+-include $(OBJS:.o=.d)
 
 $(DAYS): main
 	./main $@ $(filter a b,$(MAKECMDGOALS))
@@ -15,4 +24,4 @@ a b:
 	@:
 
 clean:
-	rm main
+	rm -rf build main
