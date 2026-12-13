@@ -6,8 +6,8 @@
 
 /*
  * MAP: (string, function pointer)
-*/
-std::map<std::string, std::string(*)(std::istream&)> function_map = {
+ */
+std::map<std::string, std::string (*)(std::istream &)> function_map = {
     {"day_01/a", day01a},
     {"day_01/b", day01b},
     {"day_02/a", day02a},
@@ -22,16 +22,21 @@ std::map<std::string, std::string(*)(std::istream&)> function_map = {
     {"day_06/b", day06b},
     {"day_07/a", day07a},
     {"day_07/b", day07b},
+    {"day_08/a", day08a},
+    {"day_08/b", day08b},
 };
 
-
-int main(int argc, char **argv) {
-    std::cout << "Welcome to AOC 2026!\n" << std::endl;
+int main(int argc, char **argv)
+{
+    std::cout << "Welcome to AOC 2026!\n"
+              << std::endl;
 
     std::string want = argc > 1 ? std::string(argv[1]) + "/" + (argc > 2 ? argv[2] : "") : "";
 
-    for (auto &elem : function_map) {
-        if (!elem.first.starts_with(want)) continue;
+    for (auto &elem : function_map)
+    {
+        if (!elem.first.starts_with(want))
+            continue;
         std::ifstream in("input/" + elem.first + ".in");
         std::cout << elem.first << std::endl;
         std::cout << "\t" << elem.second(in) << std::endl;
