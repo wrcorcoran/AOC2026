@@ -15,6 +15,7 @@
 #include <string_view>
 #include <cmath>
 #include <cassert>
+#include <sstream>
 
 const int MOD = std::pow(10.0, 9.0) + 7.0;
 typedef unsigned long long ull;
