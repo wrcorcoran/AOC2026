@@ -20,3 +20,4 @@
 
 const int MOD = std::pow(10.0, 9.0) + 7.0;
 typedef unsigned long long ull;
+typedef std::pair<uint, uint> coord;
