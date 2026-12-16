@@ -22,3 +22,5 @@ std::string day09a(std::istream &in);
 std::string day09b(std::istream &in);
 std::string day10a(std::istream &in);
 std::string day10b(std::istream &in);
+std::string day11a(std::istream &in);
+std::string day11b(std::istream &in);

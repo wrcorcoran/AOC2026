@@ -1,4 +1,4 @@
-CXXFLAGS=-I. -std=c++23 -MMD -MP
+CXXFLAGS=-I. -std=c++26 -MMD -MP
 SRCS=main.cpp $(wildcard src/day_*/*.cpp)
 OBJS=$(SRCS:%.cpp=build/%.o)
 DAYS=$(notdir $(wildcard src/day_*))
