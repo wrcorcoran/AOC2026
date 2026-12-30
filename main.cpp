@@ -21,15 +21,17 @@ std::map<std::string, std::string (*)(std::istream &)> function_map = {
     {"day_06/a", day06a},
     {"day_06/b", day06b},
     {"day_07/a", day07a},
-    {"day_07/b", day07b},
+    // {"day_07/b", day07b},
     {"day_08/a", day08a},
     {"day_08/b", day08b},
     {"day_09/a", day09a},
-    {"day_09/b", day09b},
+    // {"day_09/b", day09b},
     {"day_10/a", day10a},
     {"day_10/b", day10b},
     {"day_11/a", day11a},
     {"day_11/b", day11b},
+    {"day_12/a", day12a},
+    // {"day_12/b", day12b},
 };
 
 int main(int argc, char **argv)
