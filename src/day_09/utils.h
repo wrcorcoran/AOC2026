@@ -14,11 +14,11 @@ const std::map<std::set<std::pair<int, int>>, char> neighbors_to_char{
 
 const std::map<char, std::array<std::pair<int, int>, 2>> char_to_entry_dirs{
     {'|', {{{1, 0}, {-1, 0}}}},  // down, up
-    {'-', {{{0, 1}, {0, -1}}}},  // right, left
     {'F', {{{0, -1}, {-1, 0}}}}, // left, up
     {'7', {{{0, 1}, {-1, 0}}}},  // right, up
     {'L', {{{1, 0}, {0, -1}}}},  // down, left
     {'J', {{{0, 1}, {1, 0}}}},   // right, down
+    {'-', {{{0, 1}, {0, -1}}}},  // right, left
 };
 
 const std::map<char, std::array<std::pair<int, int>, 2>> char_to_exit_dirs{
